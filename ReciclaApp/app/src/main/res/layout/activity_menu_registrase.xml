@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/gris_claro"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".menu_registrase">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo_registro"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/verde_claro"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/slogan_registro"
+        android:textColor="@color/verde_claro"
+        android:textSize="14sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+
+    <EditText
+        android:id="@+id/txtNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/nombre"
+        android:inputType="textPersonName"
+        android:backgroundTint="@color/verde_principal"
+        android:layout_marginTop="20dp"/>
+
+
+    <EditText
+        android:id="@+id/txtCorreoRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/correo"
+        android:inputType="textEmailAddress"
+        android:backgroundTint="@color/verde_principal"
+        android:layout_marginTop="20dp"/>
+
+
+    <EditText
+        android:id="@+id/txtPasswordRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/contrasena"
+        android:inputType="textPassword"
+        android:backgroundTint="@color/verde_principal"
+        android:layout_marginTop="20dp"/>
+
+
+    <EditText
+        android:id="@+id/txtConfirmarPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/confirmar_contrasena"
+        android:inputType="textPassword"
+        android:backgroundTint="@color/verde_principal"
+        android:layout_marginTop="20dp"/>
+
+
+    <Button
+        android:id="@+id/btnRegistrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_registro"
+        android:backgroundTint="@color/verde_claro"
+        android:textColor="@color/white"
+        android:layout_marginTop="30dp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ya_cuenta"
+        android:textColor="@color/gris_texto"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"/>
+
+    <TextView
+        android:id="@+id/btnIrLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/iniciar_sesion"
+        android:textStyle="bold"
+        android:textColor="@color/verde_claro"
+        android:layout_gravity="center"
+        android:layout_marginTop="5dp"/>
+
+
+</LinearLayout>
